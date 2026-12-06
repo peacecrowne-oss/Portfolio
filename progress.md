@@ -2931,6 +2931,22 @@ Asked the same two questions as for Adidas rather than assuming: live demo link 
 
 ---
 
+## Fifth Project Added: U.S. Oil and Gas Volume Performance Analysis ✔
+
+**Objective:** on request, add a Power BI + machine learning project (470,830 ONRR oil and gas records, Jan 2015–Sep 2025, two ROI case studies) to the Featured Projects section, using the user's write-up and dashboard GIF.
+
+### Changes
+
+- Copied the user-supplied GIF (`Dashboard13.gif`, 1377×771, 1,246 frames, ~228s, 16.6MB) to `client/public/oil-gas-dashboard.gif`. Visually checked a frame against the write-up. A Pillow re-encode (half the frames, 128 colors) produced a *larger* file (~40MB, since it loses the original's inter-frame optimization), so the original is used as-is.
+- `shared/data/projects.ts` — new entry `us-oil-gas-volume-performance-analysis`, using the same `caseStudySections` structure as the other dashboard projects. All figures are transcribed from the user's write-up. Key Metrics uses emphasized paragraphs as "Case 1" / "Case 2" sub-headings. The user's financial-projection disclaimer is the last paragraph of Outcome, prefixed "Note:". Defaults follow the Walmart/Adidas precedent: `featured: false`, `liveDemoUrl: null`, `githubUrl: null`, `caseStudyLinkLabel: "Project Details"`.
+
+### Validation Results
+
+- `npm run build` — passes
+- `npm run lint` — passes
+
+---
+
 ## Current Sprint
 
 *Version 2.1 (Docker) complete and validated locally. Awaiting direction: deploy (Dockerized or otherwise), wire the client to consume the live API, refresh `requirements.md` for the new structure, begin Version 2.2 (Kubernetes/cloud container work), or move on to Version 1.1 content/feature work.*

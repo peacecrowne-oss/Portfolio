@@ -2947,6 +2947,15 @@ Asked the same two questions as for Adidas rather than assuming: live demo link 
 
 ---
 
+## Oil and Gas Project Moved to First Position ✔
+
+**Objective:** on request, place the U.S. Oil and Gas project where LeadForge was (first in the Featured Projects grid).
+
+- `shared/data/projects.ts` — moved the entry to the top of the array and set `featured: true`. The grid sorts featured projects first, in array order, so Oil and Gas is now first and LeadForge (still featured) second. The Oil and Gas case-study page now shows the "Featured Project" badge.
+- `npm run build` and `npm run lint` pass.
+
+---
+
 ## Current Sprint
 
 *Version 2.1 (Docker) complete and validated locally. Awaiting direction: deploy (Dockerized or otherwise), wire the client to consume the live API, refresh `requirements.md` for the new structure, begin Version 2.2 (Kubernetes/cloud container work), or move on to Version 1.1 content/feature work.*

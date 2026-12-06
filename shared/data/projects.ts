@@ -2,6 +2,246 @@ import type { Project } from "../types/projects";
 
 export const PROJECTS: Project[] = [
   {
+    slug: "us-oil-gas-volume-performance-analysis",
+    title: "U.S. Oil and Gas Volume Performance Analysis",
+    description:
+      "Built a Power BI dashboard and machine learning solution analyzing 470,000+ U.S. oil and gas production and disposition records (Jan 2015–Sep 2025), identifying seasonal patterns, regional performance, and $15.40M in illustrative revenue opportunities through forecasting and flaring and venting reduction.",
+    caseStudyOverview: null,
+    technologies: ["Power BI", "SQL Server", "Python", "DAX", "Scikit-learn"],
+    techStackGroups: [
+      {
+        label: "Data & Analytics",
+        items: ["Power BI", "SQL Server", "Python", "DAX (Data Analysis Expressions)"],
+      },
+      {
+        label: "Data Processing",
+        items: [
+          "Power Query (Data Transformation & Cleaning)",
+          "T-SQL",
+          "Pandas",
+          "Google Colab",
+          "ONRR Oil and Gas Dataset (470,830 Records)",
+        ],
+      },
+      {
+        label: "Machine Learning",
+        items: [
+          "Scikit-learn",
+          "Ridge Regression",
+          "Gradient Boosting Regression",
+          "Feature Engineering",
+          "Predictive Modelling",
+          "Model Performance Evaluation",
+        ],
+      },
+      {
+        label: "Core Technologies",
+        items: [
+          "ETL and Data Transformation",
+          "Star Schema Data Modelling",
+          "KPI Monitoring",
+          "Time Intelligence",
+          "Seasonal Trend Analysis",
+          "Geographic Performance Analysis",
+          "Predictive Analytics",
+          "Financial Impact and ROI Analysis",
+          "Interactive Filtering",
+        ],
+      },
+    ],
+    businessProblem: null,
+    solution: null,
+    architecture: null,
+    features: [
+      "Dynamic KPI cards for reported volume, sales-related volume, flaring and venting, reporting counties, and peak production month.",
+      "Monthly, quarterly, and year-over-year volume trend analysis.",
+      "Seasonal production patterns and peak-month identification.",
+      "Oil and natural gas commodity-specific performance analysis.",
+      "Geographic analysis across states, counties, and offshore regions.",
+      "Sales-related volume and disposition analysis.",
+      "Flaring and venting performance monitoring.",
+      "Scatter plot analysis of disposition volume and reporting frequency.",
+      "Actual versus predicted volume analysis.",
+      "Financial opportunity and ROI comparison across two business case studies.",
+      "Interactive filtering by year, commodity, geography, and land classification.",
+    ],
+    challenges: null,
+    outcome: null,
+    caseStudySections: [
+      {
+        heading: "Overview",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "This project analyzes over 470,000 U.S. oil and gas production and disposition records between January 2015 and September 2025.",
+          },
+          {
+            type: "paragraph",
+            text: "The analysis focuses on identifying seasonal production patterns, evaluating regional performance, and uncovering opportunities for revenue optimization through improved production forecasting, sales planning, and flaring and venting reduction.",
+          },
+        ],
+      },
+      {
+        heading: "Business Problem",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Oil and gas organizations face several operational and financial challenges, including:",
+          },
+          {
+            type: "list",
+            items: [
+              "Fluctuating monthly and seasonal production volumes.",
+              "Difficulty aligning production capacity with sales opportunities.",
+              "Potential revenue losses through flaring and venting.",
+              "Limited visibility into regional production performance and reporting coverage.",
+              "Challenges in anticipating high-production periods and allocating operational resources effectively.",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Energy planners need a data-driven solution to better understand seasonal production patterns, optimize resource utilization, and identify opportunities for revenue growth and operational efficiency.",
+          },
+        ],
+      },
+      {
+        heading: "Solution",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Developed an interactive Power BI dashboard and predictive analytics solution to:",
+          },
+          {
+            type: "list",
+            items: [
+              "Track monthly, quarterly, and year-over-year volume performance.",
+              "Identify recurring seasonal patterns and peak production periods.",
+              "Analyze sales-related volume and revenue optimization opportunities.",
+              "Monitor flaring and venting volumes to identify resource recovery opportunities.",
+              "Evaluate geographic production performance and reporting coverage.",
+              "Leverage machine learning to predict monthly and seasonal volume patterns.",
+              "Assess potential financial returns through scenario-based ROI analysis.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Key Metrics",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Case 1 — Seasonal Production and Sales Forecasting (2021)",
+            emphasis: true,
+          },
+          {
+            type: "list",
+            items: [
+              "Total Reported Volume: Approximately 6 billion",
+              "Volume YoY Growth: +6.52%",
+              "Sales-Related Volume: Approximately 2 billion",
+              "Sales-Related Volume Indicator: 45.49%",
+              "Reporting Counties: 262",
+              "Reporting Counties YoY Change: -2.60%",
+              "Peak Production Month: December",
+              "Projected Annual Revenue Potential: $4.56M",
+              "Estimated ROI: 204%",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Case 2 — Flaring and Venting Reduction (2019)",
+            emphasis: true,
+          },
+          {
+            type: "list",
+            items: [
+              "Total Reported Volume: Approximately 6 billion",
+              "Volume YoY Growth: +8.11%",
+              "Sales-Related Volume Share: 45.51%",
+              "Flared and Vented Volume: Approximately 95 million",
+              "Flared and Vented Volume Share: 1.96%",
+              "Reporting Counties: 274",
+              "Peak Production Month: December",
+              "Projected Annual Revenue Recovery: $10.84M",
+              "Estimated ROI: 333.64%",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Key Insights",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Reported volume increased by 6.52% in 2021, highlighting opportunities to improve production scheduling and sales planning.",
+              "December emerged as the peak production month in both case studies, demonstrating the importance of seasonal capacity planning.",
+              "Reporting coverage declined by 2.60% in 2021, potentially limiting visibility into regional production patterns.",
+              "Despite an 8.11% increase in reported volume in 2019, approximately 95 million in flared and vented volume highlighted potential resource recovery opportunities.",
+              "Seasonal forecasting presents a projected revenue opportunity of $4.56 million, with an estimated ROI of 204%.",
+              "Flaring and venting reduction presents a projected revenue recovery opportunity of $10.84 million, with an estimated ROI of 333.64%.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Business Impact",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Identified $15.40 million in combined illustrative revenue opportunities.",
+              "Estimated $11.40 million in combined net financial opportunities after implementation costs.",
+              "Demonstrated a combined potential ROI of 285.02%.",
+              "Identified opportunities to improve seasonal production scheduling and sales planning.",
+              "Provided insights for optimizing gas-handling capacity and resource allocation.",
+              "Identified potential recovery of approximately 4.75 million Mcf of natural gas under the proposed recovery scenario.",
+              "Supported data-driven investment decisions, resource conservation, and environmental sustainability.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "My Role",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Designed and developed the end-to-end business intelligence solution, including data extraction, cleaning, transformation, dimensional data modelling, and interactive dashboard development.",
+          },
+          {
+            type: "paragraph",
+            text: "Created advanced DAX measures for KPI monitoring, year-over-year comparisons, seasonal analysis, and resource efficiency. Leveraged Python and machine learning to predict seasonal volume patterns and conducted financial impact and ROI analysis to translate analytical insights into potential business opportunities.",
+          },
+        ],
+      },
+      {
+        heading: "Outcome",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "This project transformed complex historical oil and gas records into a centralized analytical solution, enabling energy analysts, planners, and researchers to better understand production trends, seasonal patterns, regional performance, and resource recovery opportunities.",
+          },
+          {
+            type: "paragraph",
+            text: "By integrating business intelligence, predictive analytics, and financial analysis, the solution identified a combined illustrative revenue potential of $15.40 million with an estimated ROI of 285.02%, providing a foundation for informed decision-making, operational efficiency, and sustainable growth.",
+          },
+          {
+            type: "paragraph",
+            text: "Note: Financial projections are illustrative estimates based on historical scenarios and assumed improvement rates, natural gas prices, and implementation costs. They represent potential rather than realized financial returns and require validation of gas-specific volumes. Oil and natural gas volumes are measured in different units, and 2025 represents a partial reporting year.",
+          },
+        ],
+      },
+    ],
+    showScreenshotsSection: false,
+    screenshots: null,
+    githubUrl: null,
+    liveDemoUrl: null,
+    imageUrl: "/oil-gas-dashboard.gif",
+    featured: true,
+    hasCaseStudy: true,
+    caseStudyLinkLabel: "Project Details",
+  },
+  {
     slug: "leadforge-ai-system",
     title: "LeadForge AI System",
     description:
@@ -624,246 +864,6 @@ export const PROJECTS: Project[] = [
     githubUrl: null,
     liveDemoUrl: null,
     imageUrl: "/walmart-dashboard.gif",
-    featured: false,
-    hasCaseStudy: true,
-    caseStudyLinkLabel: "Project Details",
-  },
-  {
-    slug: "us-oil-gas-volume-performance-analysis",
-    title: "U.S. Oil and Gas Volume Performance Analysis",
-    description:
-      "Built a Power BI dashboard and machine learning solution analyzing 470,000+ U.S. oil and gas production and disposition records (Jan 2015–Sep 2025), identifying seasonal patterns, regional performance, and $15.40M in illustrative revenue opportunities through forecasting and flaring and venting reduction.",
-    caseStudyOverview: null,
-    technologies: ["Power BI", "SQL Server", "Python", "DAX", "Scikit-learn"],
-    techStackGroups: [
-      {
-        label: "Data & Analytics",
-        items: ["Power BI", "SQL Server", "Python", "DAX (Data Analysis Expressions)"],
-      },
-      {
-        label: "Data Processing",
-        items: [
-          "Power Query (Data Transformation & Cleaning)",
-          "T-SQL",
-          "Pandas",
-          "Google Colab",
-          "ONRR Oil and Gas Dataset (470,830 Records)",
-        ],
-      },
-      {
-        label: "Machine Learning",
-        items: [
-          "Scikit-learn",
-          "Ridge Regression",
-          "Gradient Boosting Regression",
-          "Feature Engineering",
-          "Predictive Modelling",
-          "Model Performance Evaluation",
-        ],
-      },
-      {
-        label: "Core Technologies",
-        items: [
-          "ETL and Data Transformation",
-          "Star Schema Data Modelling",
-          "KPI Monitoring",
-          "Time Intelligence",
-          "Seasonal Trend Analysis",
-          "Geographic Performance Analysis",
-          "Predictive Analytics",
-          "Financial Impact and ROI Analysis",
-          "Interactive Filtering",
-        ],
-      },
-    ],
-    businessProblem: null,
-    solution: null,
-    architecture: null,
-    features: [
-      "Dynamic KPI cards for reported volume, sales-related volume, flaring and venting, reporting counties, and peak production month.",
-      "Monthly, quarterly, and year-over-year volume trend analysis.",
-      "Seasonal production patterns and peak-month identification.",
-      "Oil and natural gas commodity-specific performance analysis.",
-      "Geographic analysis across states, counties, and offshore regions.",
-      "Sales-related volume and disposition analysis.",
-      "Flaring and venting performance monitoring.",
-      "Scatter plot analysis of disposition volume and reporting frequency.",
-      "Actual versus predicted volume analysis.",
-      "Financial opportunity and ROI comparison across two business case studies.",
-      "Interactive filtering by year, commodity, geography, and land classification.",
-    ],
-    challenges: null,
-    outcome: null,
-    caseStudySections: [
-      {
-        heading: "Overview",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "This project analyzes over 470,000 U.S. oil and gas production and disposition records between January 2015 and September 2025.",
-          },
-          {
-            type: "paragraph",
-            text: "The analysis focuses on identifying seasonal production patterns, evaluating regional performance, and uncovering opportunities for revenue optimization through improved production forecasting, sales planning, and flaring and venting reduction.",
-          },
-        ],
-      },
-      {
-        heading: "Business Problem",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Oil and gas organizations face several operational and financial challenges, including:",
-          },
-          {
-            type: "list",
-            items: [
-              "Fluctuating monthly and seasonal production volumes.",
-              "Difficulty aligning production capacity with sales opportunities.",
-              "Potential revenue losses through flaring and venting.",
-              "Limited visibility into regional production performance and reporting coverage.",
-              "Challenges in anticipating high-production periods and allocating operational resources effectively.",
-            ],
-          },
-          {
-            type: "paragraph",
-            text: "Energy planners need a data-driven solution to better understand seasonal production patterns, optimize resource utilization, and identify opportunities for revenue growth and operational efficiency.",
-          },
-        ],
-      },
-      {
-        heading: "Solution",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Developed an interactive Power BI dashboard and predictive analytics solution to:",
-          },
-          {
-            type: "list",
-            items: [
-              "Track monthly, quarterly, and year-over-year volume performance.",
-              "Identify recurring seasonal patterns and peak production periods.",
-              "Analyze sales-related volume and revenue optimization opportunities.",
-              "Monitor flaring and venting volumes to identify resource recovery opportunities.",
-              "Evaluate geographic production performance and reporting coverage.",
-              "Leverage machine learning to predict monthly and seasonal volume patterns.",
-              "Assess potential financial returns through scenario-based ROI analysis.",
-            ],
-          },
-        ],
-      },
-      {
-        heading: "Key Metrics",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Case 1 — Seasonal Production and Sales Forecasting (2021)",
-            emphasis: true,
-          },
-          {
-            type: "list",
-            items: [
-              "Total Reported Volume: Approximately 6 billion",
-              "Volume YoY Growth: +6.52%",
-              "Sales-Related Volume: Approximately 2 billion",
-              "Sales-Related Volume Indicator: 45.49%",
-              "Reporting Counties: 262",
-              "Reporting Counties YoY Change: -2.60%",
-              "Peak Production Month: December",
-              "Projected Annual Revenue Potential: $4.56M",
-              "Estimated ROI: 204%",
-            ],
-          },
-          {
-            type: "paragraph",
-            text: "Case 2 — Flaring and Venting Reduction (2019)",
-            emphasis: true,
-          },
-          {
-            type: "list",
-            items: [
-              "Total Reported Volume: Approximately 6 billion",
-              "Volume YoY Growth: +8.11%",
-              "Sales-Related Volume Share: 45.51%",
-              "Flared and Vented Volume: Approximately 95 million",
-              "Flared and Vented Volume Share: 1.96%",
-              "Reporting Counties: 274",
-              "Peak Production Month: December",
-              "Projected Annual Revenue Recovery: $10.84M",
-              "Estimated ROI: 333.64%",
-            ],
-          },
-        ],
-      },
-      {
-        heading: "Key Insights",
-        blocks: [
-          {
-            type: "list",
-            items: [
-              "Reported volume increased by 6.52% in 2021, highlighting opportunities to improve production scheduling and sales planning.",
-              "December emerged as the peak production month in both case studies, demonstrating the importance of seasonal capacity planning.",
-              "Reporting coverage declined by 2.60% in 2021, potentially limiting visibility into regional production patterns.",
-              "Despite an 8.11% increase in reported volume in 2019, approximately 95 million in flared and vented volume highlighted potential resource recovery opportunities.",
-              "Seasonal forecasting presents a projected revenue opportunity of $4.56 million, with an estimated ROI of 204%.",
-              "Flaring and venting reduction presents a projected revenue recovery opportunity of $10.84 million, with an estimated ROI of 333.64%.",
-            ],
-          },
-        ],
-      },
-      {
-        heading: "Business Impact",
-        blocks: [
-          {
-            type: "list",
-            items: [
-              "Identified $15.40 million in combined illustrative revenue opportunities.",
-              "Estimated $11.40 million in combined net financial opportunities after implementation costs.",
-              "Demonstrated a combined potential ROI of 285.02%.",
-              "Identified opportunities to improve seasonal production scheduling and sales planning.",
-              "Provided insights for optimizing gas-handling capacity and resource allocation.",
-              "Identified potential recovery of approximately 4.75 million Mcf of natural gas under the proposed recovery scenario.",
-              "Supported data-driven investment decisions, resource conservation, and environmental sustainability.",
-            ],
-          },
-        ],
-      },
-      {
-        heading: "My Role",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Designed and developed the end-to-end business intelligence solution, including data extraction, cleaning, transformation, dimensional data modelling, and interactive dashboard development.",
-          },
-          {
-            type: "paragraph",
-            text: "Created advanced DAX measures for KPI monitoring, year-over-year comparisons, seasonal analysis, and resource efficiency. Leveraged Python and machine learning to predict seasonal volume patterns and conducted financial impact and ROI analysis to translate analytical insights into potential business opportunities.",
-          },
-        ],
-      },
-      {
-        heading: "Outcome",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "This project transformed complex historical oil and gas records into a centralized analytical solution, enabling energy analysts, planners, and researchers to better understand production trends, seasonal patterns, regional performance, and resource recovery opportunities.",
-          },
-          {
-            type: "paragraph",
-            text: "By integrating business intelligence, predictive analytics, and financial analysis, the solution identified a combined illustrative revenue potential of $15.40 million with an estimated ROI of 285.02%, providing a foundation for informed decision-making, operational efficiency, and sustainable growth.",
-          },
-          {
-            type: "paragraph",
-            text: "Note: Financial projections are illustrative estimates based on historical scenarios and assumed improvement rates, natural gas prices, and implementation costs. They represent potential rather than realized financial returns and require validation of gas-specific volumes. Oil and natural gas volumes are measured in different units, and 2025 represents a partial reporting year.",
-          },
-        ],
-      },
-    ],
-    showScreenshotsSection: false,
-    screenshots: null,
-    githubUrl: null,
-    liveDemoUrl: null,
-    imageUrl: "/oil-gas-dashboard.gif",
     featured: false,
     hasCaseStudy: true,
     caseStudyLinkLabel: "Project Details",
